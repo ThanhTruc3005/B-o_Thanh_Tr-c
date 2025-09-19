@@ -1,0 +1,22 @@
+a {
+  text-decoration: none;  /* bỏ gạch chân */
+  color: black;           /* chữ bình thường màu đen */
+}
+a:hover {
+  color: blue;             /* khi rê chuột vào thì đổi màu */
+  text-decoration: none; /* tuỳ chọn: có thể gạch chân khi hover */
+}
+h1 {
+    display: flex;
+    justify-content: center;
+}
+h3 {
+    display: flex;
+    justify-content: center;
+}
+.Menu a {
+    display: flex;
+    padding: 20px;
+}
+
+
